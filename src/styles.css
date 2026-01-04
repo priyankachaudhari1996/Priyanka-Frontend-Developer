@@ -1,0 +1,13 @@
+.section-card {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #eee;
+  border-radius: 6px;
+  cursor: grab;
+}
+
+
+
+/* Install Dependencies:-
+npm install reactflow dagre
+npm install @dnd-kit/core @dnd-kit/sortable @dnd-kit/utilities */
